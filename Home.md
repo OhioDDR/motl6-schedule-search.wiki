@@ -4,3 +4,5 @@ Stuff to prioritize:
 * test on android
 * see about driving down p90 on API
 * alarms for slow/broken API/lambda calls
+* cross out past events (but leave them readable)
+* calendar view? calendar export?
